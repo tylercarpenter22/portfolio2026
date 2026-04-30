@@ -1,0 +1,23 @@
+## Description
+
+A desktop application for creating, editing, and managing Dungeons & Dragons 5e character sheets — with a Java Swing GUI, full attribute logic, and JSON-based persistent storage.
+
+## The Problem
+
+Most D&D character management happens on paper or in sprawling online platforms. I wanted something self-contained: a desktop app you can run offline, with a clean UI for managing the mechanical complexity of a 5e character sheet.
+
+## My Role
+
+Solo developer. I designed the full application architecture, built the Swing GUI, implemented the OOP attribute system, and handled persistence with the Jackson JSON library.
+
+## Key Technical Decisions
+
+**Java Swing for the GUI.** This was partly a learning exercise in desktop UI development. Swing is verbose but gives fine-grained control over layout and component behavior — useful for a form-heavy interface like a character sheet.
+
+**OOP for character attribute logic.** Character attributes in D&D have real relationships: ability scores derive modifiers, modifiers feed skill bonuses, proficiency scales with level. Modeling this as a proper object hierarchy rather than flat data made the logic clean and testable.
+
+**Jackson for JSON persistence.** Characters are saved to and loaded from `.json` files. Jackson's annotation-based serialization meant I could serialize complex nested objects without writing custom parsers.
+
+## What I'd Do Differently
+
+The GUI layout was built by hand — tedious and brittle. I'd use a GUI builder or swap Swing for JavaFX, which has a more modern component model and better styling support. I'd also add an undo/redo stack, which became obviously necessary once I started using the app.

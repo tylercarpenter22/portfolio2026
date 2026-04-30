@@ -1,0 +1,23 @@
+## Description
+
+A portfolio simulation tool that lets self-directed investors model allocation strategies, run side-by-side comparisons, and stress-test ideas against live market data — without a brokerage account required. A replacement for the classic investor's spreadsheet.
+
+## The Problem
+
+Most retail investors make allocation decisions based on gut feeling or generic advice. The tools that do exist either require a brokerage login or are locked behind expensive platforms. BloomBoard is the scratchpad version: a lightweight, opinionated tool for thinking clearly about a portfolio before acting on it. Innvestor's spreadsheets usually have limited functionality and high difficulty.
+
+## My Role
+
+I drove the backend architecture and the overall product vision. This is a group project; my specific ownership includes the Express API layer, MongoDB data modeling, Finnhub API integration, and the portfolio simulation engine.
+
+## Key Technical Decisions
+
+**MongoDB over a relational database.** Portfolio configurations are document-shaped — nested allocation arrays, flexible metadata, no joins needed. MongoDB was a natural fit and kept the schema flexible as the feature set evolved.
+
+**Finnhub API for market data.** Free tier covers real-time quotes and company fundamentals. I built a thin caching layer in Express to avoid burning rate limits during active simulation sessions.
+
+**Separation of simulation logic from persistence.** The simulation engine runs as a pure function — it takes a portfolio snapshot and a date range and returns projected values. This makes it testable in isolation and easy to swap data sources later.
+
+## What I'd Do Differently
+
+The Finnhub integration is tightly coupled to specific response shapes. I'd abstract it behind a market data interface earlier so switching providers doesn't require touching the simulation code.

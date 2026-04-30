@@ -1,0 +1,23 @@
+## The Pitch
+
+A full-stack CRM web application built with Python Django and MySQL — with a focus on security-first design, role-based access control, and clean data management for small business customer records.
+
+## The Problem
+
+Off-the-shelf CRM tools are either too heavy for small teams or too light to enforce proper access control. This project was a chance to build something right-sized: secure authentication, granular permissions, and a simple but complete data model for managing customer relationships.
+
+## My Role
+
+Solo developer end-to-end. I designed the database schema, implemented authentication and authorization, built the CRUD views, and styled the frontend with HTML/CSS.
+
+## Key Technical Decisions
+
+**Django's built-in auth system as the foundation.** Rather than rolling a custom session mechanism, I extended Django's user model and permission system. This gave me a solid security baseline and let me focus on the RBAC layer on top.
+
+**Role-based access control at the view level.** Permissions are enforced with decorators on each view — not just in the template. A user with read-only access can't reach the edit endpoint directly, even with a crafted URL.
+
+**MySQL for structured relational data.** Customer records, interaction history, and business details are naturally relational. MySQL gave me foreign key enforcement and transactional integrity without extra configuration.
+
+## What I'd Do Differently
+
+The frontend is functional but not polished — plain HTML/CSS with Django templates. I'd swap it for a React frontend with an API-driven approach if I rebuilt this today, which would also make mobile responsiveness much easier.
