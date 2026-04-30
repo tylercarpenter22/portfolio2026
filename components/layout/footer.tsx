@@ -13,7 +13,7 @@ export function Footer() {
           </p>
 
           <p className="text-xs text-muted-foreground">
-            Built with Next.js · Hosted on GitHub Pages
+            Built with Next.js · Hosted on Vercel
           </p>
 
           <div className="flex items-center gap-4">

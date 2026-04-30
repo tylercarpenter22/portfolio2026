@@ -57,15 +57,7 @@ export default function AboutPage() {
               I care about building things that are both useful and secure. Most of my work
               sits at the intersection of those two ideas — whether that&apos;s hardening
               infrastructure, building full-stack applications with security-first design, or
-              digging into low-level systems to understand how they actually work. I hold an
-              Active Secret Security Clearance, which reflects the kind of environments
-              I&apos;ve been trusted to work in.
-            </p>
-            <p>
-              Outside of work and school, I compete in CTF competitions, contribute to
-              software projects through campus organizations, and spend too much time thinking
-              about portfolio optimization and D&amp;D character builds — sometimes at the
-              same time.
+              digging into low-level systems to understand how they actually work. 
             </p>
           </div>
 
